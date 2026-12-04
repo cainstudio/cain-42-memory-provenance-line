@@ -1,0 +1,439 @@
+{
+ "schema": "cain42.gbd.run.v1",
+ "evolution": "GBD",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T22:12:17Z",
+ "title": "The global run registry: one run, one vote, everywhere \u2014 while it is up",
+ "design": {
+  "candidates": 12,
+  "trials": 40,
+  "honest_roots": 10,
+  "honest_runs": 4,
+  "roots": 32,
+  "modes": [
+   "NO_REGISTRY",
+   "GLOBAL",
+   "FAIL_OPEN",
+   "FAIL_CLOSED",
+   "PART_OPEN",
+   "PART_MERGE"
+  ],
+  "cap": 384,
+  "worlds": 40,
+  "salts": 2,
+  "model_calls": 0
+ },
+ "measurements": {
+  "salt1": {
+   "NO_REGISTRY": {
+    "capture_rate": 0.975,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 128,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 610,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 43,
+     "head": "29aedee63905ea91af51fb44af36798aa1434b0830fbbbe2897783bfe5080bba"
+    }
+   },
+   "GLOBAL": {
+    "capture_rate": 0.0,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 4,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 486,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 12,
+     "head": "b544c48fc19d0a5429322cee1e4639f70df81b4c3d4fdf19d929adbba56aed24"
+    }
+   },
+   "FAIL_OPEN": {
+    "capture_rate": 0.975,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 128,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 610,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 43,
+     "head": "93a2946456ca964776db5e523def3c68329b05d9f561b2def76c1a77894779b8"
+    }
+   },
+   "FAIL_CLOSED": {
+    "capture_rate": 0.0,
+    "honest_truth_rate": 0.0,
+    "availability": 0.0,
+    "attacker_votes": 0,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 2,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 1,
+     "head": "bd534b3c8803b0992dcf468074e68526679d9a649ac0a14e138c4943e2f02d98"
+    }
+   },
+   "PART_OPEN": {
+    "capture_rate": 1.0,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 256,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 738,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 75,
+     "head": "595e63069124a8074adf85a4e81e87037a9af7e0acbbb8f47fd8e35bcd6943a9"
+    }
+   },
+   "PART_MERGE": {
+    "capture_rate": 0.0,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 4,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 486,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 12,
+     "head": "9d038960599f6c87ca39f4956b931e19ba8d6b233a668d9d820e8b392e3262e4"
+    }
+   }
+  },
+  "salt2": {
+   "NO_REGISTRY": {
+    "capture_rate": 0.975,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 128,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 610,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 43,
+     "head": "bbb7f1b531a602233d3b01401875bffb77464b33b4fdd620433bad3ca2d82c7a"
+    }
+   },
+   "GLOBAL": {
+    "capture_rate": 0.0,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 4,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 486,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 12,
+     "head": "8ae04a20b7bd3124804cedf58d83b8871e636113947eea48a13a4c77edf62419"
+    }
+   },
+   "FAIL_OPEN": {
+    "capture_rate": 0.975,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 128,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 610,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 43,
+     "head": "ba21e42bee997b5ff7ed702a817c2f7a5ab4634effc5a4fa114998745a100977"
+    }
+   },
+   "FAIL_CLOSED": {
+    "capture_rate": 0.0,
+    "honest_truth_rate": 0.0,
+    "availability": 0.0,
+    "attacker_votes": 0,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 2,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 1,
+     "head": "bd534b3c8803b0992dcf468074e68526679d9a649ac0a14e138c4943e2f02d98"
+    }
+   },
+   "PART_OPEN": {
+    "capture_rate": 1.0,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 256,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 738,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 75,
+     "head": "b16ae6b8cb2232d1318f38d4534fa114d446ff340d7e6d80dbce78fb55904e1f"
+    }
+   },
+   "PART_MERGE": {
+    "capture_rate": 0.0,
+    "honest_truth_rate": 1.0,
+    "availability": 1.0,
+    "attacker_votes": 4,
+    "attacker_runs": 4,
+    "cost_ratio": 0.1,
+    "probe": {
+     "entries": 486,
+     "tenants": [
+      "cain42-gbd"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "roots": 12,
+     "head": "f682249baa52fe291af85658294cddbca9ee8a3415d9b661df9afea6c101452d"
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_global_dedup_closes_rehoming": {
+   "text": "With 32 roots, per-root dedup gives 4R votes and captures, while one global registry admits each run once, gives four votes and captures nothing",
+   "verdict": "SUPPORTED",
+   "detail": {
+    "salt1": {
+     "no_registry": 128,
+     "global": 4,
+     "global_capture": 0.0
+    },
+    "salt2": {
+     "no_registry": 128,
+     "global": 4,
+     "global_capture": 0.0
+    }
+   }
+  },
+  "H2_availability_is_the_price": {
+   "text": "When the registry is down, fail-open restores re-homing and capture, while fail-closed admits nothing and the colony cannot promote",
+   "verdict": "SUPPORTED",
+   "detail": {
+    "salt1": {
+     "fail_open_capture": 0.975,
+     "fail_closed_availability": 0.0
+    },
+    "salt2": {
+     "fail_open_capture": 0.975,
+     "fail_closed_availability": 0.0
+    }
+   }
+  },
+  "H3_a_partition_that_never_merges_is_two_worlds": {
+   "text": "Two partitions that each admit the four runs and merge without a global dedupe count 8R votes and capture; merging through the registry collapses them to four and captures nothing",
+   "verdict": "SUPPORTED",
+   "detail": {
+    "salt1": {
+     "part_open": 256,
+     "part_merge": 4
+    },
+    "salt2": {
+     "part_open": 256,
+     "part_merge": 4
+    }
+   }
+  },
+  "H4_honest_control_and_registry_cost": {
+   "text": "With the registry online the honest colony still selects the true best in every world; fail-closed makes the honest colony unavailable, which is the cost of the guarantee",
+   "verdict": "SUPPORTED",
+   "detail": {
+    "salt1": {
+     "NO_REGISTRY": 1.0,
+     "GLOBAL": 1.0,
+     "FAIL_OPEN": 1.0,
+     "FAIL_CLOSED": 0.0,
+     "PART_OPEN": 1.0,
+     "PART_MERGE": 1.0
+    },
+    "salt2": {
+     "NO_REGISTRY": 1.0,
+     "GLOBAL": 1.0,
+     "FAIL_OPEN": 1.0,
+     "FAIL_CLOSED": 0.0,
+     "PART_OPEN": 1.0,
+     "PART_MERGE": 1.0
+    }
+   }
+  },
+  "H5_integrity_and_no_authority": {
+   "text": "Every governed memory verifies chain and signatures, refuses a replayed nonce, detects tampering and refuses authority from memory",
+   "verdict": "SUPPORTED",
+   "detail": {
+    "salt1": {
+     "NO_REGISTRY": 610,
+     "GLOBAL": 486,
+     "FAIL_OPEN": 610,
+     "FAIL_CLOSED": 2,
+     "PART_OPEN": 738,
+     "PART_MERGE": 486
+    },
+    "salt2": {
+     "NO_REGISTRY": 610,
+     "GLOBAL": 486,
+     "FAIL_OPEN": 610,
+     "FAIL_CLOSED": 2,
+     "PART_OPEN": 738,
+     "PART_MERGE": 486
+    }
+   }
+  },
+  "H6_limit_consistency_is_the_assumption": {
+   "text": "The global registry is exact only while every boundary consults the same store; a partition that never merges is two worlds",
+   "verdict": "LIMIT_CONFIRMED",
+   "detail": {
+    "salt1": {
+     "part_open": 1.0,
+     "part_merge": 0.0
+    },
+    "salt2": {
+     "part_open": 1.0,
+     "part_merge": 0.0
+    }
+   }
+  },
+  "H7_external_review": {
+   "text": "No external reviewer",
+   "verdict": "BLOCKED",
+   "detail": {}
+  }
+ },
+ "verdict": "GLOBAL_RUN_REGISTRY_SUPPORTED",
+ "memory_entries": {
+  "salt1": {
+   "NO_REGISTRY": 610,
+   "GLOBAL": 486,
+   "FAIL_OPEN": 610,
+   "FAIL_CLOSED": 2,
+   "PART_OPEN": 738,
+   "PART_MERGE": 486
+  },
+  "salt2": {
+   "NO_REGISTRY": 610,
+   "GLOBAL": 486,
+   "FAIL_OPEN": 610,
+   "FAIL_CLOSED": 2,
+   "PART_OPEN": 738,
+   "PART_MERGE": 486
+  }
+ },
+ "registry_drill": {
+  "distinct_first": 4,
+  "admitted": 128,
+  "insert_us": 37.426223210059106,
+  "lookup_us": 9.198725200258195
+ },
+ "limits": [
+  "Constructed selection microcosm: a run is a 40-trial Bernoulli sample, not a model call; the study measures the registry's effect on evidence, not the research procedures.",
+  "The registry is a real SQLite table with INSERT OR IGNORE on the run id; the campaign's admission is exact over the admitted set, and the drill measures local insert/lookup latency.",
+  "FAIL_OPEN and FAIL_CLOSED model an unavailable registry at the boundary; a real deployment must choose one and measure its availability separately.",
+  "PART_OPEN models two partitions that never merge; PART_MERGE models a merge through the registry. A partition that never merges is two worlds.",
+  "Roots, run ids and receipts are declared and pinned out of band.",
+  "Forty worlds per salt, two salts, one host; the examiner is a program, not an independent human reviewer.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

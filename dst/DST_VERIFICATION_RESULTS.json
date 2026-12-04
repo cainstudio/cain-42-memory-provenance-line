@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.dst.verification.v1",
+ "command": "python3 -I verify_dst_offline.py <clean-copy>",
+ "output": "101/101 checks passed",
+ "exit_code": 0
+}

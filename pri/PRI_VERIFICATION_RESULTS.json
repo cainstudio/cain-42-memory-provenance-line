@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.pri.verification.v1",
+ "command": "python3 -I verify_pri_offline.py <bundle>",
+ "exit": 0,
+ "output": "219/219 checks passed\n"
+}
